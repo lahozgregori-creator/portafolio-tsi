@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio grupal de estudiantes de Tecnología y Servicios de Internet.">
+    <meta name="theme-color" content="#080d18">
+    <title>Portafolio Grupal | TSI</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">T</span>
+                <span>TSI<span class="logo-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Abrir menú" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#integrantes">Integrantes</a></li>
+                <li><a href="#proyecto">Acerca del proyecto</a></li>
+                <li><a href="#juego">Número Secreto</a></li>
+            </ul>
+
+            <a href="#integrantes" class="nav-button">Ver portafolios</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section class="hero" id="inicio">
+            <div class="hero-content container">
+
+                <span class="eyebrow">
+                    PROYECTO UNIVERSITARIO · TSI
+                </span>
+
+                <h1>
+                    Conoce nuestro trabajo.
+                    <span>Descubre nuestro talento.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Un espacio digital donde presentamos nuestras
+                    habilidades, experiencias y proyectos desarrollados
+                    durante nuestra formación académica.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#integrantes" class="button button-primary">
+                        Conocer integrantes →
+                    </a>
+
+                    <a href="#proyecto" class="button button-secondary">
+                        Acerca del proyecto
+                    </a>
+                </div>
+
+                <div class="hero-bottom">
+                    <span>HTML · CSS · JAVASCRIPT</span>
+                    <span>PORTAFOLIO DIGITAL</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- INTEGRANTES -->
+        <section class="section container" id="integrantes">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">NUESTRO EQUIPO</span>
+                    <h2>Conoce a los integrantes</h2>
+                </div>
+
+                <p>
+                    Cada integrante tiene su propio espacio para
+                    presentar su perfil y sus proyectos.
+                </p>
+            </div>
+
+            <div class="team-grid" id="team-grid"></div>
+
+        </section>
+
+
+        <!-- PORTAFOLIO INDIVIDUAL -->
+        <section class="profile-section container" id="perfil" hidden>
+
+            <button class="back-button" id="back-to-team">
+                ← Volver a los integrantes
+            </button>
+
+            <div id="profile-content"></div>
+
+        </section>
+
+
+        <!-- ACERCA DEL PROYECTO -->
+        <section class="about-section" id="proyecto">
+
+            <div class="container about-content">
+
+                <div>
+                    <span class="eyebrow">SOBRE ESTE PROYECTO</span>
+                    <h2>Un espacio para mostrar lo que sabemos hacer.</h2>
+                </div>
+
+                <div class="about-description">
+
+                    <p>
+                        Este proyecto forma parte de la asignatura
+                        Tecnología y Servicios de Internet. Su propósito
+                        es reunir los portafolios personales de los
+                        integrantes del equipo en un mismo sitio web.
+                    </p>
+
+                    <p>
+                        El sitio integra tecnologías web fundamentales
+                        y un juego interactivo desarrollado con
+                        JavaScript.
+                    </p>
+
+                    <div class="technology-list">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             JUEGO NUMERO SECRETO
+        ================================== -->
+
+        <section class="game-section" id="juego">
+
+            <div class="game-container">
+
+                <!-- PORTADA DEL JUEGO -->
+                <div class="game-intro">
+
+                    <span class="eyebrow">
+                        DESAFÍO INTERACTIVO · TSI
+                    </span>
+
+                    <h2>
+                        NÚMERO <span>SECRETO</span>
+                    </h2>
+
+                    <p>
+                        No es cuestión de suerte. Es cuestión de estrategia,
+                        lógica y precisión. ¿Tienes lo necesario para
+                        descifrar el número oculto?
+                    </p>
+
+                    <div class="game-status">
+                        <span class="status-light"></span>
+                        SISTEMA DE DESAFÍOS ACTIVO
+                    </div>
+
+                </div>
+
+
+                <!-- ESTADÍSTICAS -->
+                <div class="game-stats">
+
+                    <article class="stat-card">
+                        <span>PARTIDAS</span>
+                        <strong id="stat-games">0</strong>
+                        <small>Total jugadas</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>VICTORIAS</span>
+                        <strong id="stat-wins">0</strong>
+                        <small>Desafíos superados</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>PRECISIÓN</span>
+                        <strong id="stat-accuracy">0%</strong>
+                        <small>Porcentaje de éxito</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>RÉCORD</span>
+                        <strong id="stat-record">0</strong>
+                        <small>Mejor puntuación</small>
+                    </article>
+
+                </div>
+
+
+                <!-- EXPERIENCIA -->
+                <div class="player-level">
+
+                    <div class="level-information">
+
+                        <div>
+                            <span class="level-label">
+                                NIVEL DEL JUGADOR
+                            </span>
+
+                            <h3 id="player-rank">Principiante</h3>
+                        </div>
+
+                        <div class="level-number">
+                            NIVEL
+                            <strong id="player-level-number">1</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="xp-track">
+                        <div class="xp-progress" id="xp-progress"></div>
+                    </div>
+
+                    <div class="xp-information">
+                        <span id="xp-current">0 XP</span>
+                        <span id="xp-next">100 XP para el siguiente nivel</span>
+                    </div>
+
+                </div>
+
+
+                <!-- DIFICULTADES -->
+                <div class="difficulty-heading">
+
+                    <div>
+                        <span class="eyebrow">
+                            SELECCIONA TU DESAFÍO
+                        </span>
+
+                        <h3>Elige tu dificultad</h3>
+                    </div>
+
+                    <span class="difficulty-note">
+                        Cada nivel tiene sus propias reglas.
+                    </span>
+
+                </div>
+
+
+                <div class="difficulty-grid">
+
+                    <button class="difficulty-card easy selected"
+                        data-difficulty="easy" type="button">
+
+                        <span class="difficulty-icon">01</span>
+                        <strong>PRINCIPIANTE</strong>
+                        <span>Del 1 al 20</span>
+                        <small>8 oportunidades · 90 segundos</small>
+
+                    </button>
+
+                    <button class="difficulty-card normal"
+                        data-difficulty="normal" type="button">
+
+                        <span class="difficulty-icon">02</span>
+                        <strong>EXPERTO</strong>
+                        <span>Del 1 al 100</span>
+                        <small>7 oportunidades · 60 segundos</small>
+
+                    </button>
+
+                    <button class="difficulty-card hard"
+                        data-difficulty="hard" type="button">
+
+                        <span class="difficulty-icon">03</span>
+                        <strong>LEYENDA</strong>
+                        <span>Del 1 al 500</span>
+                        <small>8 oportunidades · 45 segundos</small>
+
+                    </button>
+
+                </div>
+
+
+                <!-- TABLERO -->
+                <div class="game-board">
+
+                    <div class="game-board-top">
+
+                        <div>
+                            <span class="board-label">
+                                DESAFÍO ACTUAL
+                            </span>
+
+                            <h3 id="current-difficulty">
+                                PRINCIPIANTE
+                            </h3>
+                        </div>
+
+                        <div class="timer-box" id="timer-box">
+
+                            <span>TIEMPO RESTANTE</span>
+
+                            <strong id="game-timer">01:30</strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="timer-track">
+                        <div id="timer-progress"></div>
+                    </div>
+
+
+                    <!-- NÚMERO -->
+                    <div class="secret-area">
+
+                        <span class="secret-caption">
+                            NÚMERO ENCRIPTADO
+                        </span>
+
+                        <div class="secret-number" id="secret-display">
+                            ?
+                        </div>
+
+                        <p id="game-message" aria-live="polite">
+                            Selecciona tu dificultad y comienza el desafío.
+                        </p>
+
+                    </div>
+
+
+                    <!-- OPORTUNIDADES -->
+                    <div class="attempts-area">
+
+                        <div>
+                            <span>OPORTUNIDADES RESTANTES</span>
+                            <strong id="attempts-label">8 / 8</strong>
+                        </div>
+
+                        <div class="attempt-dots" id="attempt-dots"></div>
+
+                    </div>
+
+
+                    <!-- ENTRADA -->
+                    <div class="guess-area">
+
+                        <label for="guess-input">
+                            INTRODUCE TU NÚMERO
+                        </label>
+
+                        <div class="guess-controls">
+
+                            <input
+                                type="number"
+                                id="guess-input"
+                                placeholder="?"
+                                min="1"
+                                max="20"
+                                autocomplete="off"
+                                disabled
+                            >
+
+                            <button id="submit-guess" type="button" disabled>
+                                COMPROBAR →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TECLADO -->
+                    <div class="keypad" id="game-keypad">
+
+                        <button type="button" data-key="1" disabled>1</button>
+                        <button type="button" data-key="2" disabled>2</button>
+                        <button type="button" data-key="3" disabled>3</button>
+
+                        <button type="button" data-key="4" disabled>4</button>
+                        <button type="button" data-key="5" disabled>5</button>
+                        <button type="button" data-key="6" disabled>6</button>
+
+                        <button type="button" data-key="7" disabled>7</button>
+                        <button type="button" data-key="8" disabled>8</button>
+                        <button type="button" data-key="9" disabled>9</button>
+
+                        <button type="button" data-action="clear" disabled>C</button>
+                        <button type="button" data-key="0" disabled>0</button>
+                        <button type="button" data-action="delete" disabled>⌫</button>
+
+                    </div>
+
+
+                    <!-- ACCIONES -->
+                    <div class="game-actions">
+
+                        <button id="hint-button" type="button" disabled>
+                            ✦ UTILIZAR PISTA
+                        </button>
+
+                        <button id="start-game" type="button">
+                            INICIAR DESAFÍO
+                        </button>
+
+                        <button id="restart-game" type="button" hidden>
+                            ↻ NUEVA PARTIDA
+                        </button>
+
+                    </div>
+
+
+                    <!-- HISTORIAL DE INTENTOS -->
+                    <div class="attempt-history">
+
+                        <div class="history-heading">
+
+                            <h4>REGISTRO DE INTENTOS</h4>
+
+                            <span id="history-count">0 intentos</span>
+
+                        </div>
+
+                        <div id="guess-history">
+                            <p class="empty-history">
+                                Tus intentos aparecerán aquí.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ESTADÍSTICAS EXTRA -->
+                <div class="extra-stats">
+
+                    <div class="extra-stat">
+                        <span>🔥 RACHA ACTUAL</span>
+                        <strong id="stat-streak">0</strong>
+                        <small>Victorias consecutivas</small>
+                    </div>
+
+                    <div class="extra-stat">
+                        <span>🏆 MEJOR RACHA</span>
+                        <strong id="stat-best-streak">0</strong>
+                        <small>Récord de victorias</small>
+                    </div>
+
+                    <div class="extra-stat">
+                        <span>⚡ EXPERIENCIA</span>
+                        <strong id="stat-xp">0 XP</strong>
+                        <small>Experiencia acumulada</small>
+                    </div>
+
+                </div>
+
+
+                <!-- HISTORIAL DE PARTIDAS -->
+                <div class="match-history">
+
+                    <div class="match-history-heading">
+
+                        <div>
+                            <span class="eyebrow">
+                                TU TRAYECTORIA
+                            </span>
+
+                            <h3>Últimas partidas</h3>
+                        </div>
+
+                        <button id="reset-stats" type="button">
+                            Reiniciar estadísticas
+                        </button>
+
+                    </div>
+
+                    <div id="match-history-list">
+                        <p class="empty-history">
+                            Todavía no tienes partidas registradas.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <p class="game-footer-note">
+                    NÚMERO SECRETO · DESARROLLADO CON HTML, CSS Y JAVASCRIPT
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">T</span>
+                TSI.
+            </a>
+
+            <p>
+                Proyecto Final · Tecnología y Servicios de Internet
+            </p>
+
+            <span>
+                © <span id="current-year"></span> Portafolio Grupal
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/juego.js"></script>
+
+</body>
+</html>
